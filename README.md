@@ -92,8 +92,6 @@ Indexes are created on frequently used columns to improve query performance.
 - Bookings(Customer_id)
 - Bookings(Cab_id)
 - Bookings(Booking_date)
-- Trip_details(Booking_id)
-- Feedback(Booking_id)
 
 ### SQL View
 
